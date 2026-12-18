@@ -1,4 +1,8 @@
-## Hi there 👋
+Hi, I'm Caroline. I hold a BSc in Artificial Intelligence from Johannes Kepler University Linz and currently study psychology at the University of Vienna.
+
+For my bachelor's thesis, I built a study platform with Next.js, PostgreSQL, Docker and the Last.fm API, ran a study with 121 participants on it, and analysed the data in Python.
+
+I like building things people actually use, and then finding out from the data how they use them.
 
 <!--
 **cjethan/cjethan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
